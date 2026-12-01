@@ -12,7 +12,7 @@
 
 ![Bar chart of awards by state: Associate's degree](charts/01_awards_by_state_Associate_s_degree.png)
 
-**What I see:**California provides the most number of associates degrees, second is Texas, third is Florida. 
+**What I see:** California provides the most number of associates degrees, second is Texas, third is Florida. 
 
 **Possible explanation:** These states have a lot of associate granting institutions. 
 
@@ -42,11 +42,11 @@
 
 ![Bar chart of awards by state: Certificates of at least 12 weeks but less than 1 year](charts/04_awards_by_state_Certificates_of_at_least_12_weeks_but_less_than_1_year.png)
 
-**What I see:**Awarding certificates of 12 weeks to a year show, is an activity space where California has the most participation, but there are also other states such as Florida, Georgia, Texas, and North Carolina that provide them. There are 20,000 less short certificate awards, compared to longer term certificate awards. 
+**What I see:** Awarding certificates of 12 weeks to a year show, is an activity space where California has the most participation, but there are also other states such as Florida, Georgia, Texas, and North Carolina that provide them. There are 20,000 less short certificate awards, compared to longer term certificate awards. 
 
 **Possible explanation:** There are not that many institutions granting short term certificates. 
 
-**What this chart can't tell us:**
+**What this chart can't tell us:** what type of certificates are being awarded and how they compare between states 
 
 ### 5. Certificates of at least 2 but less than 4 years
 
