@@ -1,0 +1,31 @@
+VarNumber,VarName,N,SUM,MEAN,MIN,MAX,varTitle
+31130,CTOTALT,"307,825","11,101,904",36,0,"25,129",Grand total
+31085,CTOTALM,"307,825","4,542,576",15,0,"9,911",Grand total men
+31090,CTOTALW,"307,825","6,559,328",21,0,"17,316",Grand total women
+31580,CAIANT,"307,825","66,512",0,0,523,American Indian or Alaska Native total 
+31515,CAIANM,"307,825","24,664",0,0,305,American Indian or Alaska Native men 
+31520,CAIANW,"307,825","41,848",0,0,218,American Indian or Alaska Native women 
+31585,CASIAT,"307,825","763,240",2,0,"3,353",Asian total 
+31525,CASIAM,"307,825","328,386",1,0,"1,582",Asian men
+31530,CASIAW,"307,825","434,854",1,0,"1,805",Asian women 
+31590,CBKAAT,"307,825","1,221,974",4,0,"3,549",Black or African American total 
+31535,CBKAAM,"307,825","412,142",1,0,"1,038",Black or African American men 
+31540,CBKAAW,"307,825","809,832",3,0,"3,467",Black or African American women 
+31575,CHISPT,"307,825","2,174,790",7,0,"7,417",Hispanic or Latino total 
+31505,CHISPM,"307,825","838,682",3,0,"3,717",Hispanic or Latino men 
+31510,CHISPW,"307,825","1,336,108",4,0,"4,385",Hispanic or Latino women 
+31595,CNHPIT,"307,825","25,874",0,0,261,Native Hawaiian or Other Pacific Islander total
+31545,CNHPIM,"307,825","10,256",0,0,96,Native Hawaiian or Other Pacific Islander men
+31550,CNHPIW,"307,825","15,618",0,0,165,Native Hawaiian or Other Pacific Islander women 
+31600,CWHITT,"307,825","5,302,754",17,0,"16,709",White total 
+31555,CWHITM,"307,825","2,197,726",7,0,"5,882",White men 
+31560,CWHITW,"307,825","3,105,028",10,0,"12,009",White women 
+31605,C2MORT,"307,825","412,908",1,0,772,Two or more races total
+31565,C2MORM,"307,825","164,502",1,0,325,Two or more races men
+31570,C2MORW,"307,825","248,406",1,0,479,Two or more races women
+31125,CUNKNT,"307,825","433,062",1,0,"3,690",Race/ethnicity unknown total
+31075,CUNKNM,"307,825","187,446",1,0,"1,423",Race/ethnicity unknown men
+31080,CUNKNW,"307,825","245,616",1,0,"2,267",Race/ethnicity unknown women
+31095,CNRALT,"307,825","700,790",2,0,"6,079",U.S. Nonresident total
+31015,CNRALM,"307,825","378,772",1,0,"2,831",U.S. Nonresident men
+31020,CNRALW,"307,825","322,018",1,0,"3,248",U.S. Nonresident women

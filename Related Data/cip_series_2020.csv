@@ -1,0 +1,49 @@
+cip_family,cip_series_code,series_title,in_ipeds_2023_24_dictionary
+1,01,Agricultural/Animal/Plant/Veterinary Science and Related Fields,Y
+3,03,Natural Resources and Conservation,Y
+4,04,Architecture and Related Services,Y
+5,05,"Area, Ethnic, Cultural, Gender, and Group Studies",Y
+9,09,"Communication, Journalism, and Related Programs",Y
+10,10,Communications Technologies/Technicians and Support Services,Y
+11,11,Computer and Information Sciences and Support Services,Y
+12,12,"Culinary, Entertainment, and Personal Services",Y
+13,13,Education,Y
+14,14,Engineering,Y
+15,15,Engineering/Engineering-related Technologies/Technicians,Y
+16,16,"Foreign Languages, Literatures, and Linguistics",Y
+19,19,Family and Consumer Sciences/Human Sciences,Y
+22,22,Legal Professions and Studies,Y
+23,23,English Language and Literature/Letters,Y
+24,24,"Liberal Arts and Sciences, General Studies and Humanities",Y
+25,25,Library Science,Y
+26,26,Biological and Biomedical Sciences,Y
+27,27,Mathematics and Statistics,Y
+28,28,"Military Science, Leadership and Operational Art",N
+29,29,Military Technologies and Applied Sciences,Y
+30,30,Multi/Interdisciplinary Studies,Y
+31,31,"Parks, Recreation, Leisure, Fitness, and Kinesiology",Y
+32,32,Basic Skills and Developmental/Remedial Education,N
+33,33,Citizenship Activities,N
+34,34,Health-related Knowledge and Skills,N
+35,35,Interpersonal and Social Skills,N
+36,36,Leisure and Recreational Activities,N
+37,37,Personal Awareness and Self-improvement,N
+38,38,Philosophy and Religious Studies,Y
+39,39,Theology and Religious Vocations,Y
+40,40,Physical Sciences,Y
+41,41,Science Technologies/Technicians,Y
+42,42,Psychology,Y
+43,43,"Homeland Security, Law Enforcement, Firefighting and Related Protective Services",Y
+44,44,Public Administration and Social Service Professions,Y
+45,45,Social Sciences,Y
+46,46,Construction Trades,Y
+47,47,Mechanic and Repair Technologies/Technicians,Y
+48,48,Precision Production,Y
+49,49,Transportation and Materials Moving,Y
+50,50,Visual and Performing Arts,Y
+51,51,Health Professions and Related Programs,Y
+52,52,"Business, Management, Marketing, and Related Support Services",Y
+53,53,High School/Secondary Diplomas and Certificates,N
+54,54,History,Y
+60,60,Health Professions Residency/Fellowship Programs,N
+61,61,Medical Residency/Fellowship Programs,N
