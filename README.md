@@ -12,41 +12,41 @@
 
 ![Bar chart of awards by state: Associate's degree](charts/01_awards_by_state_Associate_s_degree.png)
 
-**What I see:** _TODO_
+**What I see:**California provides the most number of associates degrees, second is Texas, third is Florida. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** These states have a lot of associate granting institutions. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** What field the associates degrees are in.
 
 ### 2. Bachelor's degree
 
 ![Bar chart of awards by state: Bachelor's degree](charts/02_awards_by_state_Bachelor_s_degree.png)
 
-**What I see:** _TODO_
+**What I see:** California awards the most Bachelor's degree, second Texas, third New York. In this case Florida provides the fourth must number of awards. This leads me to question if  Florida is primarily an associates degree granting state. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** CA, TX, and NY have the most bachelors degree granting institutions; these states have the most students seeking bachelor's degrees
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** How many award granting institutions there are by state. 
 
 ### 3. Certificates of at least 1 but less than 2 years
 
 ![Bar chart of awards by state: Certificates of at least 1 but less than 2 years](charts/03_awards_by_state_Certificates_of_at_least_1_but_less_than_2_years.png)
 
-**What I see:** _TODO_
+**What I see:** California provides a disproportionate amount of certificates of at least 1 but less than 2 years. Next is Texas. Third is less apparent between Florida, Illinois, and Indiana. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** California has a lot of certificate granting institutions
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** What kinds of certificates people are pursuing
 
 ### 4. Certificates of at least 12 weeks but less than 1 year
 
 ![Bar chart of awards by state: Certificates of at least 12 weeks but less than 1 year](charts/04_awards_by_state_Certificates_of_at_least_12_weeks_but_less_than_1_year.png)
 
-**What I see:** _TODO_
+**What I see:**Awarding certificates of 12 weeks to a year show, is an activity space where California has the most participation, but there are also other states such as Florida, Georgia, Texas, and North Carolina that provide them. There are 20,000 less short certificate awards, compared to longer term certificate awards. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** There are not that many institutions granting short term certificates. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:**
 
 ### 5. Certificates of at least 2 but less than 4 years
 
