@@ -2,7 +2,7 @@
 
 ## Overview
 
-**Question:** _TODO_
+**Question:** What are the characteristics of degrees and certificates awarded by state and how do they distribute across racial and gender categories? 
 
 **Data:** IPEDS completions, 2023-2024
 
