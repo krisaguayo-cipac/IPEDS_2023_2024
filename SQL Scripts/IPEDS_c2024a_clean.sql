@@ -2,13 +2,13 @@ WITH labels AS (
   SELECT DISTINCT TRIM(VarName) AS var_name,
          ROUND(CAST(CodeValue AS DOUBLE), 4) AS code_num,
          TRIM(valuelabel) AS label
-  FROM read_csv('/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/C2024A/c2024_a_key/FrequenciesRV-Table 1.csv',
+  FROM read_csv('/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/data/raw/C2024A/c2024_a_key/FrequenciesRV-Table 1.csv',
                 all_varchar = true)
 ),
 cip_data AS (
   SELECT DISTINCT cip_family,
          series_title
-  FROM read_csv('/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/Related Data/cip_series_2020.csv')
+  FROM read_csv('/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/data/raw/Related Data/cip_series_2020.csv')
 )
 SELECT h.INSTNM    AS institution,
        h.STABBR    AS state,
@@ -46,8 +46,8 @@ SELECT h.INSTNM    AS institution,
        a.CNRALT  AS nonresident_total,
        a.CNRALM  AS nonresident_men,
        a.CNRALW  AS nonresident_women
-FROM '/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/C2024A/c2024_a_rv.csv' a
-JOIN '/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/hd2024/hd2024.csv' h
+FROM '/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/data/raw/C2024A/c2024_a_rv.csv' a
+JOIN '/Users/joseaguayo-barragan/Documents/Data_projects/IPEDS_2023_2024/data/raw/hd2024/hd2024.csv' h
   ON a.UNITID = h.UNITID
 LEFT JOIN labels prog
   ON prog.var_name = 'CIPCODE'  AND prog.code_num = ROUND(CAST(a.CIPCODE AS DOUBLE), 4)
