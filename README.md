@@ -52,9 +52,9 @@
 
 ![Bar chart of awards by state: Certificates of at least 2 but less than 4 years](charts/05_awards_by_state_Certificates_of_at_least_2_but_less_than_4_years.png)
 
-**What I see:** _TODO_
+**What I see:** A lot more starts are awarding these kinds of certificates compared to the previous ones. I wonder what is the total number of certificates awarded compared to other types of awards. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** Trade programs that are of interest require longer terms. 
 
 **What this chart can't tell us:** _TODO_
 
@@ -62,59 +62,59 @@
 
 ![Bar chart of awards by state: Certificates of less than 12 weeks](charts/06_awards_by_state_Certificates_of_less_than_12_weeks.png)
 
-**What I see:** _TODO_
+**What I see:**  Kentucky gives out a lot of certificates that are less than 12 weeks. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** They may have an industry in their state that encourages the certificate type. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** what type of certificate they are giving. 
 
 ### 7. Doctor's degree - other
 
 ![Bar chart of awards by state: Doctor's degree - other](charts/07_awards_by_state_Doctor_s_degree_-_other.png)
 
-**What I see:** _TODO_
+**What I see:** California and Virginia give out the most amount of doctorate degrees (other), followed by Massachusetts. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** These states have large university institutions that are well known. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** What subject matter the degrees are in. 
 
 ### 8. Doctor's degree - professional practice
 
 ![Bar chart of awards by state: Doctor's degree - professional practice](charts/08_awards_by_state_Doctor_s_degree_-_professional_practice.png)
 
-**What I see:** _TODO_
+**What I see:** Only a handful of states are known for awarding large number of professional practice doctorates. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** There is strong infrastructure for the training of professional practice doctorates. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** what subjects these doctorates are in. 
 
 ### 9. Doctor's degree - research/scholarship
 
 ![Bar chart of awards by state: Doctor's degree - research/scholarship](charts/09_awards_by_state_Doctor_s_degree_-_research_scholarship.png)
 
-**What I see:** _TODO_
+**What I see:** California again awards the most number of these. The remaining that award large number of degrees seems o be states known for having strong university. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** Large investment in research, these places are hubs for research. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** The industries/subject fields. 
 
 ### 10. Master's degree
 
 ![Bar chart of awards by state: Master's degree](charts/10_awards_by_state_Master_s_degree.png)
 
-**What I see:** _TODO_
+**What I see:** California again is the first, this time New York has a competing amount of degrees awarded. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** Demand for the industries of these master's degrees. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** If there is demand. 
 
 ### 11. Post-master's certificate
 
 ![Bar chart of awards by state: Post-master's certificate](charts/11_awards_by_state_Post-master_s_certificate.png)
 
-**What I see:** _TODO_
+**What I see:** New York is leading in this category. 
 
-**Possible explanation:** _TODO_
+**Possible explanation:** Possible association with the type of master's degree awarded. 
 
 **What this chart can't tell us:** _TODO_
 
@@ -122,16 +122,16 @@
 
 ![Bar chart of awards by state: Postbaccalaureate certificate](charts/12_awards_by_state_Postbaccalaureate_certificate.png)
 
-**What I see:** _TODO_
+**What I see:** Many states award these.
 
-**Possible explanation:** _TODO_
+**Possible explanation:** This type of award has become more attractive to students as results of changing labor demands. 
 
-**What this chart can't tell us:** _TODO_
+**What this chart can't tell us:** The type of certificates being Awarded.
 
 ## Patterns across award levels
 
-_TODO_
+California Awards the most number of degrees of any kind, with the exception of certificates of 1-2 years and 12-week certificates, post-master's certificates, and Post Baccalaureate. 
 
 ## Methods and limitations
 
-_TODO_
+From this data we cannot tell if the award amounts are nominal compared between them, given that different states have different population sizes. We can also not tell what type of fields the awards are being granted in 
