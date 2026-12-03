@@ -1,0 +1,19 @@
+title: IPEDS Completions
+url: "https://krisaguayo-cipac.github.io"
+baseurl: "/IPEDS_2023_2024"
+markdown: kramdown
+collections:
+  charts:
+    output: true
+    permalink: /charts/:name/
+exclude:
+  - README.md
+  - C2024A
+  - C2024B
+  - C2024C
+  - Clean Data
+  - Related Data
+  - SQL Scripts
+  - hd2024
+  - IPEDS_c2024a.ipynb
+  - IPEDS_c2024a_clean.csv
