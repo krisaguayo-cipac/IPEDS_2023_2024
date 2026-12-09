@@ -3,20 +3,30 @@ layout: default
 title: "Explore US Institutions"
 ---
 
-<div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); overflow: hidden;">
-<iframe id="chart" src="{{ '/Charts/US_Education_Overview/Institutions_by_Jurisdiction_Interactive.html' | relative_url }}" title="Interactive chart of US Institutions. Hover over individual states for more." width="1220" height="1040" scrolling="no" style="border: 0; display: block; transform-origin: 0 0;"></iframe>
+<div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%);">
+<iframe id="chart"
+  src="{{ '/Charts/US_Education_Overview/Institutions_by_Jurisdiction_Interactive.html' | relative_url }}"
+  title="Interactive chart of US Institutions. Hover over individual states for more."
+  scrolling="no"
+  style="border: 0; display: block; width: 100%; height: 1040px;"></iframe>
 </div>
 
 <script>
-  const box = document.getElementById("chart-box");
-  const chart = document.getElementById("chart");
-  function fitChart() {
-    const scale = Math.min(1, box.clientWidth / 1220);
-    chart.style.transform = "scale(" + scale + ")";
-    box.style.height = 1040 * scale + "px";
-  }
-  window.addEventListener("resize", fitChart);
-  fitChart();
+  (function () {
+    var chart = document.getElementById("chart");
+    function fit() {
+      try {
+        var doc = chart.contentDocument;
+        var h = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
+        if (h) chart.style.height = h + "px";
+      } catch (e) {}
+    }
+    chart.addEventListener("load", function () {
+      fit();
+      try { new ResizeObserver(fit).observe(chart.contentDocument.documentElement); } catch (e) {}
+    });
+    window.addEventListener("resize", fit);
+  })();
 </script>
 
 [Open the chart on its own]({{ '/Charts/US_Education_Overview/Institutions_by_Jurisdiction_Interactive.html' | relative_url }})
