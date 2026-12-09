@@ -19,4 +19,4 @@ title: "Program families (interactive)"
   fitChart();
 </script>
 
-[Open the chart on its own]({{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }})
+[Open the chart on its own]({{ '/Charts/program_family_distributions/US_Institution_Count_By_Group.md' | relative_url }})
