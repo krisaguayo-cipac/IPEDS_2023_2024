@@ -3,8 +3,6 @@ layout: default
 title: "Program families (interactive)"
 ---
 
-# Program family distributions
-
 <div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); overflow: hidden;">
 <iframe id="chart" src="{{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }}" title="Interactive chart of program family distributions by award level" width="1220" height="1040" scrolling="no" style="border: 0; display: block; transform-origin: 0 0;"></iframe>
 </div>
