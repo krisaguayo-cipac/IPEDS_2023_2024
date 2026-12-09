@@ -3,20 +3,22 @@ layout: default
 title: "Program families (interactive)"
 ---
 
-<div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); overflow: hidden;">
-<iframe id="chart" src="{{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }}" title="Interactive chart of program family distributions by award level" width="1220" height="1040" scrolling="no" style="border: 0; display: block; transform-origin: 0 0;"></iframe>
+<div id="chart-box" style="width: min(1800px, calc(100vw - 32px)); margin: 0 auto; overflow: hidden;">
+<iframe id="chart" src="{{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }}" title="Interactive chart of program family awards by state and demographics" scrolling="no" style="border: 0; display: block; width: 100%; min-height: 1000px;"></iframe>
 </div>
 
 <script>
-  const box = document.getElementById("chart-box");
   const chart = document.getElementById("chart");
   function fitChart() {
-    const scale = Math.min(1, box.clientWidth / 1220);
-    chart.style.transform = "scale(" + scale + ")";
-    box.style.height = 1040 * scale + "px";
+    const doc = chart.contentDocument;
+    const height = Math.max(doc.documentElement.scrollHeight, doc.body.scrollHeight);
+    if (height) chart.style.height = height + "px";
   }
+  chart.addEventListener("load", function () {
+    fitChart();
+    new ResizeObserver(fitChart).observe(chart.contentDocument.body);
+  });
   window.addEventListener("resize", fitChart);
-  fitChart();
 </script>
 
-[Open the chart on its own]({{ '/Charts/program_family_distributions/US_Institution_Count_By_Group.md' | relative_url }})
+[Open the chart on its own]({{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }})
