@@ -1,17 +1,24 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2870
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\margl1440\margr1440\vieww11520\viewh8400\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+---
+layout: default
+title: "Program families (interactive)"
+---
 
-\f0\fs24 \cf0 ---\
-layout: default\
-title: "Program families (interactive)"\
----\
-\
-<iframe src="\{\{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url \}\}"\
-        title="Interactive chart of program family distributions by award level"\
-        width="100%" height="700" style="border: 0;"></iframe>\
-\
-[Open the chart full screen](\{\{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url \}\})}
+# Program family distributions
+
+<div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%); overflow: hidden;">
+<iframe id="chart" src="{{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }}" title="Interactive chart of program family distributions by award level" width="1220" height="1040" scrolling="no" style="border: 0; display: block; transform-origin: 0 0;"></iframe>
+</div>
+
+<script>
+  const box = document.getElementById("chart-box");
+  const chart = document.getElementById("chart");
+  function fitChart() {
+    const scale = Math.min(1, box.clientWidth / 1220);
+    chart.style.transform = "scale(" + scale + ")";
+    box.style.height = 1040 * scale + "px";
+  }
+  window.addEventListener("resize", fitChart);
+  fitChart();
+</script>
+
+[Open the chart on its own]({{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }})
