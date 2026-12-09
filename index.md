@@ -3,31 +3,12 @@ layout: default
 title: Home
 ---
 
-# IPEDS Awards by State and Award Level (2023-2024)
+# IPEDS Data Exploration
 
-**Question:** What are the characteristics of degrees and certificates awarded by state and how do they distribute across racial and gender categories? 
- 
-**Data:** IPEDS completions, 2023-2024
+The integrated postsecondary education data system is a central hub collecting relevant information about degree granting institutions in the United States. They track many variables such as profit/non-profit, highest award granted, award level, program focus, and many more. In the near future, this GitHub page will provide a dashboard where a user may explore U.S. higher education data at the national, state, and institution levels.
 
-## Charts
+The chart below is a broad overview of the US Education System by Institution Count Per Jurisdiction. 
 
-{% for chart in site.charts %}
-- [{{ chart.title }}]({{ chart.url | relative_url }})
-{% endfor %}
+## Institutions by jurisdiction
 
-## Patterns across award levels
- 
-California Awards the most number of degrees of any kind, with the exception of certificates of 1-2 years and 12-week certificates, post-master's certificates, and Post Baccalaureate. 
- 
-### Program families across award levels
- 
-**Which program families recur across levels:** _TODO_
- 
-**How the mix changes from short certificates to doctorates:** _TODO_
- 
-**How this connects to the state patterns:** _TODO_
-
-## Methods and limitations
- 
-From this data we cannot tell if the award amounts are nominal compared between them, given that different states have different population sizes. We can also not tell what type of fields the awards are being granted in
-
+![Bar chart of IPEDS 2023-2024 institutions by state, territory, and federal district. California has the most, with 668.]({{ "/Charts/US_Education_Overview/Institutions_by_Jurisdiction.png" | relative_url }})
