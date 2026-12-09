@@ -9,6 +9,4 @@ The integrated postsecondary education data system is a central hub collecting r
 
 The chart below is a broad overview of the US Education System by Institution Count Per Jurisdiction. 
 
-## Institutions by jurisdiction
-
 ![Bar chart of IPEDS 2023-2024 institutions by state, territory, and federal district. California has the most, with 668.]({{ "/Charts/US_Education_Overview/Institutions_by_Jurisdiction.png" | relative_url }})
