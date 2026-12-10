@@ -16,8 +16,9 @@ This is a dashboard in development for exploring the IPEDS 2023-2024 dataset. Tw
 This view answers questions such as:
 
 - How many institutions does each US jurisdiction have?
+- What is the geographic span of the US Education system?
 - How many institutions are private, public, or for-profit?
-- What types of awards do they give, and how many?
+- What types of awards do they give, how many and to who?
 
 ## Explore Completions by Field
 
