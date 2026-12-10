@@ -3,6 +3,8 @@ layout: default
 title: "Explore US Institutions"
 ---
 
+<p>Select a state to begin exploring, or view data for the entire U.S. education system.</p>
+
 <div id="chart-box" style="width: min(1220px, calc(100vw - 32px)); margin-left: 50%; transform: translateX(-50%);">
 <iframe id="chart"
   src="{{ '/Charts/US_Education_Overview/Institutions_by_Jurisdiction_Interactive.html' | relative_url }}"

@@ -3701,7 +3701,7 @@ function renderProgramChart() {
     margin: { l: 300, r: 40, t: 75, b: 60 },
     title: `Program Family Distribution: ${awardLevel}`,
     xaxis: { title: "Total awards", rangemode: "tozero" },
-    yaxis: { title: "Program family", autorange: "reversed" },
+    yaxis: { title: "Program family", autorange: "reversed", automargin: true },
     showlegend: false,
   }, { responsive: true });
 }
