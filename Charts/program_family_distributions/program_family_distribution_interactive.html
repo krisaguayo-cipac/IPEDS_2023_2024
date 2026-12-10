@@ -21,8 +21,6 @@ select { font: inherit; max-width: 100%; padding: 5px; }
 </head>
 <body>
 <main>
-<h1>Program Family Award Distribution</h1>
-<p>Choose an award level, then hover over a program family to compare its award counts by state and demographic group.</p>
 <div class="chart-layout">
 <section id="program-family-panel">
 <div class="control"><label for="award-level-filter"><strong>Award level</strong></label><select id="award-level-filter"></select></div>
@@ -3650,12 +3648,11 @@ return Plotly;
 </section>
 <aside id="detail-panel">
 <h2 id="detail-title">Program family details</h2>
-<p id="detail-status" aria-live="polite">Hover over a program family to see state and demographic distributions.</p>
+<p id="detail-status" aria-live="polite"></p>
 <div id="detail-charts" hidden>
 <h3>State / jurisdiction awards</h3><div id="state-chart"></div>
 <div class="control"><label for="demographic-filter"><strong>Demographic distribution</strong></label><select id="demographic-filter"></select></div>
 <h3 id="demographic-title"></h3><div id="demographic-chart"></div>
-<p>Demographic counts use first-major awards, following the notebook's demographic reporting convention.</p>
 </div>
 </aside>
 </div>
@@ -3757,7 +3754,7 @@ awardLevelFilter.addEventListener("change", () => {
     selectedFamily = null;
     detailCharts.hidden = true;
     detailTitle.textContent = "Program family details";
-    detailStatus.textContent = "Hover over a program family to see state and demographic distributions.";
+    detailStatus.textContent = "";
   }
 });
 demographicFilter.addEventListener("change", renderDemographics);
