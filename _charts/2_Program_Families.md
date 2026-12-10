@@ -7,7 +7,7 @@ title: "Explore Program Families"
 <iframe id="chart"
   src="{{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }}"
   title="Interactive chart of program family awards by state and demographics"
-  style="border: 0; display: block; width: 100%; height: 85vh; min-height: 560px; max-height: 960px;"></iframe>
+  style="border: 0; display: block; width: 100%; height: 100vh;"></iframe>
 </div>
 
 [Open the chart on its own]({{ '/Charts/program_family_distributions/program_family_distribution_interactive.html' | relative_url }})
