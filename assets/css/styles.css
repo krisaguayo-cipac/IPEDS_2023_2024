@@ -1,4 +1,9 @@
 body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
 .wrap { max-width: 52rem; margin: 0 auto; padding: 1rem; }
 .site-nav a { margin-right: 1rem; }
+a:link,
+a:visited,
+a:hover,
+a:active,
+a:focus { color: #000; }
 img { max-width: 100%; height: auto; }
