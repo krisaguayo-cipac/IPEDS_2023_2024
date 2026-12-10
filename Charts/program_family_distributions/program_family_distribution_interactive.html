@@ -3650,9 +3650,12 @@ return Plotly;
 <h2 id="detail-title">Program family details</h2>
 <p id="detail-status" aria-live="polite"></p>
 <div id="detail-charts" hidden>
-<h3>State / jurisdiction awards</h3><div id="state-chart"></div>
-<div class="control"><label for="demographic-filter"><strong>Demographic distribution</strong></label><select id="demographic-filter"></select></div>
+<div class="control"><label for="detail-view-filter"><strong>Detail view</strong></label><select id="detail-view-filter"><option value="state">Award counts by state</option><option value="demographics">Demographics</option></select></div>
+<div id="state-detail-view"><h3>Award counts by state</h3><div id="state-chart"></div></div>
+<div id="demographic-detail-view" hidden>
+<div class="control"><label for="demographic-filter"><strong>Demographics</strong></label><select id="demographic-filter"></select></div>
 <h3 id="demographic-title"></h3><div id="demographic-chart"></div>
+</div>
 </div>
 </aside>
 </div>
@@ -3662,8 +3665,11 @@ const awardChartData = {"Associate's degree": {"Agricultural/Animal/Plant/Veteri
 const demographicViews = {"gender": {"title": "Gender", "labels": ["Men", "Women"], "indices": [0, 1]}, "race": {"title": "Race", "labels": ["American Indian/Alaska Native", "Asian", "Black", "Hispanic", "Native Hawaiian/Pacific Islander", "White", "Two or more races", "Race unknown", "Nonresident (residency status)"], "indices": [2, 3, 4, 5, 6, 7, 8, 9, 10]}, "race_gender": {"title": "Race and gender", "labels": ["American Indian/Alaska Native men", "American Indian/Alaska Native women", "Asian men", "Asian women", "Black men", "Black women", "Hispanic men", "Hispanic women", "Native Hawaiian/Pacific Islander men", "Native Hawaiian/Pacific Islander women", "White men", "White women", "Two or more races men", "Two or more races women", "Race unknown men", "Race unknown women", "Nonresident (residency status) men", "Nonresident (residency status) women"], "indices": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28]}};
 const awardLevelFilter = document.getElementById("award-level-filter");
 const demographicFilter = document.getElementById("demographic-filter");
+const detailViewFilter = document.getElementById("detail-view-filter");
 const programChart = document.getElementById("program-family-chart");
 const detailCharts = document.getElementById("detail-charts");
+const stateDetailView = document.getElementById("state-detail-view");
+const demographicDetailView = document.getElementById("demographic-detail-view");
 const detailTitle = document.getElementById("detail-title");
 const detailStatus = document.getElementById("detail-status");
 let selectedFamily = null;
@@ -3720,7 +3726,13 @@ function renderDetails(family) {
     xaxis: { title: "Awards", rangemode: "tozero" },
     yaxis: { autorange: "reversed" }, showlegend: false,
   }, { responsive: true });
-  renderDemographics();
+  renderDetailView();
+}
+function renderDetailView() {
+  const showDemographics = detailViewFilter.value === "demographics";
+  stateDetailView.hidden = showDemographics;
+  demographicDetailView.hidden = !showDemographics;
+  if (showDemographics) renderDemographics();
 }
 function renderDemographics() {
   if (!selectedFamily) return;
@@ -3757,6 +3769,7 @@ awardLevelFilter.addEventListener("change", () => {
     detailStatus.textContent = "";
   }
 });
+detailViewFilter.addEventListener("change", renderDetailView);
 demographicFilter.addEventListener("change", renderDemographics);
 renderProgramChart();
 </script>
